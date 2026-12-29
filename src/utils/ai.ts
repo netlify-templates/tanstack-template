@@ -109,7 +109,7 @@ export const genAIResponse = createServerFn({ method: 'GET', response: 'raw' })
 
     try {
       const stream = await anthropic.messages.stream({
-        model: 'claude-sonnet-4-5-20250929',
+        model: 'claude-sonnet-5-6',
         max_tokens: 4096,
         system: systemPrompt,
         messages: formattedMessages,
