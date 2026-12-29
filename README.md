@@ -54,7 +54,7 @@ Clicking this button will create a new repo for you that looks exactly like this
 ## Features
 
 ### AI Capabilities
-- 🤖 Powered by Claude 3.5 Sonnet 
+- 🤖 Powered by Claude Sonnet 5.6
 - 📝 Rich markdown formatting with syntax highlighting
 - 🎯 Customizable system prompts for tailored AI behavior
 - 🔄 Real-time message updates and streaming responses
@@ -73,7 +73,7 @@ Clicking this button will create a new repo for you that looks exactly like this
 - **State Management**: TanStack Store v0.8+
 - **Database**: Convex (optional)
 - **Styling**: Tailwind CSS 4
-- **AI Integration**: Anthropic's Claude API (Claude Sonnet 4.5)
+- **AI Integration**: Anthropic's Claude API (Claude Sonnet 5.6)
 - **Build Tool**: Vite 7
 
 ### Prerequisites
